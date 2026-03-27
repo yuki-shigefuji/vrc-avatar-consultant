@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VRC Avatar Modification Consultant</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main id="app">
+        <!-- Home Screen -->
+        <section id="screen-home" class="screen active">
+            <div class="glass-card main-hero">
+                <h1 class="glow-text">VRC Avatar<br><span class="accent">Consultant</span></h1>
+                <p class="subtitle">あなたの理想のアバター改変を言語化し、コンセプトを形にします。</p>
+                <button id="start-btn" class="primary-btn">相談を始める</button>
+            </div>
+        </section>
+
+        <!-- Consultation Screen -->
+        <section id="screen-consult" class="screen">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress-fill"></div>
+            </div>
+            <div id="dialogue-container" class="glass-card dialogue-card">
+                <h2 id="question-text">質問を読み込み中...</h2>
+                <div id="options-grid" class="options-grid">
+                    <!-- Options will be injected here -->
+                </div>
+                <div id="input-area" class="input-area hidden">
+                    <input type="text" id="text-input" placeholder="入力してください...">
+                    <button id="next-btn" class="secondary-btn">次へ</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Checkpoint Screen -->
+        <section id="screen-checkpoint" class="screen">
+            <div class="glass-card checkpoint-card">
+                <h2 class="checkpoint-title">方向性の確認</h2>
+                <p class="subtitle">ここまでの情報を整理しました。方向性は合っていますか？</p>
+                <div id="checkpoint-summary" class="checkpoint-summary">
+                    <!-- Summary will be injected here -->
+                </div>
+                <div class="checkpoint-actions">
+                    <button id="checkpoint-ok" class="primary-btn">このまま進める</button>
+                    <button id="checkpoint-edit" class="outline-btn">一部修正したい</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Concept Sheet Screen -->
+        <section id="screen-result" class="screen">
+            <div class="concept-sheet-container">
+                <div id="concept-sheet" class="glass-card concept-sheet">
+                    <!-- Concept Sheet Content -->
+                </div>
+                <div class="actions">
+                    <button id="restart-btn" class="outline-btn">最初からやり直す</button>
+                    <button id="download-btn" class="primary-btn">シートを保存</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
